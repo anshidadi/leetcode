@@ -14,4 +14,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/anshidadi/leetcode/tree/master/0058-length-of-last-word) |
+## Math
+|  |
+| ------- |
+| [2651-calculate-delayed-arrival-time](https://github.com/anshidadi/leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 <!---LeetCode Topics End-->
